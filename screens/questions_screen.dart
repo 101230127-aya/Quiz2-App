@@ -12,7 +12,8 @@ class QuestionsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
+    return Container(
+      padding: EdgeInsets.all(20),
       width: double.infinity,
       child: Column(
         children: [
@@ -30,8 +31,10 @@ class QuestionsScreen extends StatelessWidget {
           }),
 
           const SizedBox(height: 20),
+          OutlinedButton(onPressed: , child: Text("submit")),
         ],
       ),
     );
   }
 }
+//singlechildscrollview
